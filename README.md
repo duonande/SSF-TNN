@@ -1,6 +1,6 @@
 # SSF-TNN
 
-This repository contains Python training code and processed inputs for Cora, DBLP and AMiner. Each dataset directory includes training, validation and test files under `data/`, precomputed 32-dimensional embeddings under `embeddings_32/` and meta-path edge lists under `metapath/`. Raw source archives are excluded.
+This repository contains Python training code and processed inputs for Cora, DBLP and AMiner. Each dataset directory includes training, validation and test files under `data/`, precomputed 32-dimensional embeddings under `embeddings_32/` and meta-path edge lists under `metapath/`. 
 
 ## Run the Cora configuration
 
