@@ -9,7 +9,7 @@ From the repository root, run these commands in a Python 3 environment.
     python -m pip install -r requirements.txt
     python main.py
 
-The default configuration runs five training sessions of 200 epochs and evaluates RMSE and MAE. It uses the supplied bsp_tr, bsp_va and bsp_te files. Their equivalence to the original case5 split has not been verified. Dependency versions and training results have not been validated for this package.
+The default configuration runs five training sessions of 200 epochs and evaluates RMSE and MAE. It uses the supplied bsp_tr, bsp_va and bsp_te files. 
 
 For DBLP or AMiner, change both input paths, entity and relation counts and meta-path lists in main.py to match the dataset.
 
